@@ -1,0 +1,83 @@
+\renewcommand{\thesection}{3}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+
+\section{Phương pháp nghiên cứu}
+\subsection{Dataset (2 tháng)}
+\subsubsection{Nguồn dữ liệu}
+Thu thập từ 2 dataset chính:
+\begin{itemize}
+    \item \textbf{VNEMOS} được giới thiệu lần đầu trong bài báo \textit{"Vietnamese Speech Emotion Inference Using Deep Neural Networks"} \cite{VNEMOSDataset} của Vietnam National University, Hanoi (VNU). Bộ dữ liệu này bao gồm khoảng 250 đoạn âm thanh được trích xuất từ phim, chương trình truyền hình và các buổi biểu diễn trực tiếp, với tổng thời lượng khoảng 30 phút. Mỗi đoạn được gán nhãn cảm xúc thuộc một trong năm lớp: \textit{vui}, \textit{buồn}, \textit{giận dữ}, \textit{lo âu/sợ hãi} và \textit{bình thường}. Dữ liệu được cân bằng giữa các lớp, đảm bảo tính đại diện tương đối giữa các cảm xúc. 
+    \item \textbf{UIT-VSMEC} (Vietnamese Social Media Emotion Corpus) \cite{UITVSMECDataset} – mặc dù là bộ dữ liệu văn bản, được sử dụng bổ trợ trong quá trình nghiên cứu để tham chiếu và so sánh các phân bố cảm xúc trong tiếng Việt. Bộ dữ liệu này bao gồm hơn 6.900 câu tiếng Việt được thu thập từ mạng xã hội, được gán nhãn theo 6 loại cảm xúc khác nhau. 
+\end{itemize}
+\subsubsection{Tiền xử lý dữ liệu}
+Trước khi đưa vào huấn luyện, dữ liệu âm thanh từ VNEMOS được xử lý theo các bước:
+\begin{enumerate}
+    \item \textbf{Chuẩn hóa định dạng}: chuyển đổi tất cả các file trong dataset về cùng 1 định dạng \texttt{.wav} \cite{Gondohanindijo2023}.
+    \item \textbf{Cắt và lọc nhiễu}: sử dụng kỹ thuật Voice Activity Detection (VAD) nhằm loại bỏ các đoạn im lặng và nhiễu nền khỏi tín hiệu âm thanh trước khi trích xuất đặc trưng. Theo nghiên cứu của Alghifari \textit{et al.} \cite{Alghifari2019VAD}, việc áp dụng VAD giúp tăng độ chính xác của mô hình SER trung bình khoảng 3.7\% so với dữ liệu chưa được xử lý.
+    \item \textbf{Trích xuất đặc trưng}:
+    Mô hình sử dụng hai loại đặc trưng chính được chứng minh hiệu quả trong trong bài toán SER, bao gồm \textbf{log-Mel Spectrogram} và \textbf{HuBERT} được trích xuất từ mô hình tự giám sát. 
+    Theo Jiao et al. (2024) \cite{MFHCA2024}, việc kết hợp giữa đặc trưng phổ (spectrogram) và đặc trưng học sâu tự giám sát (HuBERT) giúp mô hình tận dụng được cả thông tin tần số - thời gian ở mức thấp và ngữ cảnh ngữ âm ở mức cao. 
+    Đặc trưng log-Mel Spectrogram phản ánh tốt về cách con người cảm nhận âm thanh, trong khi HuBERT có khả năng học các biểu diễn ngữ cảnh giàu thông tin liên quan đến cảm xúc, người nói và nội dung lời nói.
+
+    Quy trình trích xuất đặc trưng được mô tả như sau:
+    \begin{itemize}
+        \item \textbf{Log-Mel Spectrogram}: Âm thanh đầu vào được chia thành các khung 3 giây, áp dụng cửa sổ Hamming (40ms, bước nhảy 10ms), sau đó thực hiện Biến đổi Fourier rời rạc (DFT) với độ dài 800 và lấy 200 điểm đầu tiên để tạo thành đặc trưng log-Mel. Đặc trưng này được đưa vào \textbf{Module Multi-Spatial Fusion (MF)} nhằm trích xuất thông tin cảm xúc ở các không gian tần số và thời gian khác nhau.
+        \item \textbf{HuBERT Features}: Sử dụng đầu ra của lớp ẩn cuối cùng từ mô hình HuBERT được huấn luyện trước mà không cần fine-tuning. Đặc trưng này cung cấp thông tin ngữ cảnh phong phú về lời nói, giúp mô hình học sâu nắm bắt được tín hiệu cảm xúc tiềm ẩn trong ngữ âm.
+    \end{itemize}
+
+    Hai tập đặc trưng này được hợp nhất bằng \textbf{Hierarchical Cooperative Attention (HCA)}, cho phép mô hình học mối quan hệ tương hỗ giữa thông tin phổ và thông tin ngữ cảnh, từ đó nâng cao độ chính xác nhận dạng cảm xúc. Như tác giả khẳng định, \textit{“the hierarchical fusion of different features is helpful in SER tasks”} \cite{MFHCA2024}, cho thấy việc kết hợp phân cấp giữa các loại đặc trưng giúp cải thiện đáng kể hiệu suất của mô hình.
+
+    \item \textbf{Chuẩn hóa đặc trưng}: 
+Chuẩn hóa các đặc trưng với phương pháp \textit{z-score normalization} (chuẩn hóa theo trung bình và độ lệch chuẩn) để dữ liệu đầu vào có phân phối đồng nhất giữa các mẫu. 
+Phương pháp này đã được chứng minh giúp cải thiện hiệu suất mô hình SER nhờ giảm sự chênh lệch về biên độ giữa các đặc trưng \cite{Normalisation}.
+\end{enumerate}
+\subsection{Phát triển model (4 tháng)}
+
+\begin{itemize}
+    \item \textbf{Khối trích xuất đặc trưng âm thanh:} 
+    Sử dụng hai nguồn đặc trưng chính là \textit{log-Mel Spectrogram} và đặc trưng 
+    ngữ âm học sâu từ mô hình \textit{HuBERT}. 
+    Luận văn dùng các đặc trưng này nhầm mục đích phản ánh thông tin tần số–thời gian và ngữ cảnh ngữ âm của giọng nói.
+
+    \item \textbf{Khối mã hoá ngữ cảnh hội thoại:} 
+    Mỗi đoạn hội thoại được biểu diễn dưới dạng chuỗi các phát ngôn (utterances). 
+    Các phát ngôn liền kề được chuyển thành vector embedding bằng mô hình ngôn ngữ tiền huấn luyện 
+    \textit{PhoBERT}, sau đó đưa qua một \textit{Transformer encoder} để học mối quan hệ ngữ nghĩa 
+    giữa các lượt lời, giúp mô hình nắm bắt được diễn tiến cảm xúc trong hội thoại.
+
+    \item \textbf{Khối kết hợp đặc trưng:} 
+    Hai loại đặc trưng (âm thanh và hội thoại) được kết hợp bằng cơ chế 
+    \textit{Hierarchical Cooperative Attention (HCA)}, cho phép mô hình học mối tương quan 
+    giữa thông tin phổ và thông tin ngữ cảnh.
+    Sau đó được đưa qua lớp \textit{softmax} để phân loại cảm xúc.
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{./imgs/ser_model.png}
+    \caption{Sơ đồ kiến trúc mô hình Speech Emotion Recognition (SER) cho tiếng Việt.}
+    \label{fig:ser_model}
+\end{figure}
+
+\subsection{Đánh giá và giải thích model (2 tháng)}
+
+Hiệu quả của mô hình được đánh giá bằng các chỉ số chuẩn trong bài toán phân loại cảm xúc giọng nói.  
+Giả sử có $N$ mẫu kiểm thử, với nhãn thật $y_i$ và nhãn dự đoán $\hat{y}_i$.
+
+\paragraph{Độ chính xác (Accuracy):}
+\begin{equation}
+\mathrm{Accuracy} = \frac{1}{N} \sum_{i=1}^{N} \mathbf{1}(\hat{y}_i = y_i)
+\end{equation}
+
+\paragraph{Precision, Recall và F1-score:}
+\begin{align}
+\mathrm{Precision}_c &= \frac{TP_c}{TP_c + FP_c} \\
+\mathrm{Recall}_c &= \frac{TP_c}{TP_c + FN_c} \\
+\mathrm{F1}_c &= \frac{2 \times \mathrm{Precision}_c \times \mathrm{Recall}_c}{\mathrm{Precision}_c + \mathrm{Recall}_c}
+\end{align}
+
+\paragraph{Chỉ số trung bình:}
+\begin{align}
+\mathrm{Macro\text{-}F1} &= \frac{1}{C} \sum_{c=1}^{C} \mathrm{F1}_c \\
+\mathrm{Weighted\text{-}F1} &= \sum_{c=1}^{C} \frac{N_c}{N} \times \mathrm{F1}_c
+\end{align}

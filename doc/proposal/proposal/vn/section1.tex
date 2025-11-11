@@ -1,0 +1,46 @@
+\renewcommand{\thesection}{1}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\section{Giới thiệu đề tài}
+\label{summary}
+
+Nhận dạng cảm xúc trong giọng nói (Speech Emotion Recognition - SER) là bài toán phân loại tự động trạng thái cảm xúc của người nói từ tín hiệu âm thanh. 
+Đầu vào của hệ thống là file âm thanh giọng nói tiếng Việt, đầu ra là nhãn cảm xúc (vui, buồn, giận dữ, lo lắng, bất ngờ). 
+Đề tài được chọn do tính ứng dụng cao trong các lĩnh vực như; Theo nghiên cứu của Chi Zeng et al. \cite{Zeng2025-aq} các hệ thống như tương tác giữa người - máy hiện đại, 
+nghiên cứu của Yeşim {ÜLGEN SÖNMEZ} \textit{et al.} \cite{ULGENSONMEZ2024200351} chỉ ra rằng SER có ứng dụng rộng trong y học, 
+dịch vụ khách hàng và robot, cùng với đó Dat Quoc Nguyen and Anh Tuan Nguyen \cite{phobert} cho ra đời model PhoBERT cho tiếng Việt đạt độ chính xác 94.22\% khẳng định khả năng áp dụng SER trong giao tiếp tự nhiên. 
+Đề tài hướng đến xây dựng mô hình SER độc lập người nói bằng cách kết hợp:
+\begin{itemize}
+    \item \textbf{Đặc trưng âm thanh sâu}: log-Mel Spectrogram và HuBERT để trích xuất thông tin tần số – thời gian và ngữ cảnh giọng nói.
+    \item \textbf{Ngữ cảnh hội thoại}: PhoBERT và Transformer để học mối quan hệ giữa các lượt lời nói.
+    \item \textbf{Hợp nhất đặc trưng}: Hierarchical Cooperative Attention (HCA) để kết hợp âm thanh và ngữ cảnh.
+    \item \textbf{Phân loại}: Lớp Softmax để dự đoán nhãn cảm xúc cuối cùng.
+\end{itemize}
+\newpage
+
+\subsection{Các nghiên cứu liên quan đến đề tài}
+\label{related_work}
+
+Các công trình này tập trung vào các hướng nghiên cứu chính như: 
+(i) sử dụng đặc trưng học sâu từ các mô hình tiền huấn luyện (HuBERT, PhoBERT), 
+(ii) học ngữ cảnh hội thoại bằng Transformer và Attention, 
+và (iii) hợp nhất đa đặc trưng bằng cơ chế Hierarchical Cooperative Attention (HCA).
+
+\begin{table}[H]
+\centering
+\caption{Tổng hợp các công trình nghiên cứu liên quan (Literature Matrix)}
+\label{tab:literature_matrix}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{|c|p{3.5cm}|p{4cm}|p{2.5cm}|p{3cm}|p{3cm}|}
+\hline
+\textbf{STT} & \textbf{Tác giả / Năm} & \textbf{Phương pháp / Mô hình chính} & \textbf{Dữ liệu sử dụng} & \textbf{Kết quả chính} & \textbf{Liên quan đến đề tài} \\ \hline
+1 & Chi Zeng \textit{et al.} (2025) \cite{Zeng2025-aq} & Khảo sát toàn diện về SER: từ đặc trưng thủ công (MFCC, prosody) đến học sâu (CNN, Transformer, HuBERT). & IEMOCAP, RAVDESS, Emo-DB & Xác định xu hướng dùng HuBERT và Transformer trong SER hiện đại. & Nền tảng lý thuyết và xu hướng nghiên cứu cho mô hình SER kết hợp HCA. \\ \hline
+2 & Yeşim Ülgen Sönmez \textit{et al.} (2024) \cite{ULGENSONMEZ2024200351} & Khảo sát toàn diện về SER: từ các phương pháp cổ điển đến học sâu (CNN, LSTM); so sánh các classifier trên EMO-DB, RAVDESS, SAVEE, EMOVO. & EMO-DB, RAVDESS, SAVEE, EMOVO & Phương pháp học sâu cho kết quả tốt hơn, nhưng phương pháp cổ điển quan trọng trong xác định đặc trưng định nghĩa speech. & Nền tảng lý thuyết và xu hướng phương pháp SER từ quá khứ đến hiện tại. \\ \hline
+3 & Dat Quoc Nguyen and Anh Tuan Nguyen (2020) \cite{phobert} & PhoBERT – mô hình ngôn ngữ tiền huấn luyện cho tiếng Việt. & VLSP, UIT-VSFC, ViCTSD & Accuracy đạt 94.22\% trên các tác vụ NLP tiếng Việt. & Nền tảng ngữ cảnh hội thoại tiếng Việt trong SER. \\ \hline
+4 & W. Chen \textit{et al.} (2023) \cite{Chen2023DST} & Deformable Speech Transformer (DST) với attention window điều kiện theo đầu vào. & IEMOCAP, MELD & Cải thiện khả năng học đặc trưng cảm xúc đa độ phân giải. & Hỗ trợ hướng “đặc trưng học sâu + Transformer” trong đề tài. \\ \hline
+5 & Wang \textit{et al.} (2023) \cite{wang2023emotionperception} & Speech Emotion Recognition based on Emotion Perception: mô hình học sâu kết hợp phân loại và hồi quy để nắm bắt mức độ cảm xúc. & RAVDESS, EMO-DB, SAVEE & Cải thiện độ chính xác 6–8\% so với CNN và BiLSTM truyền thống. & Củng cố hướng “học sâu + đặc trưng cảm xúc” cho SER trong đề tài. \\ \hline
+
+\end{tabular}
+}
+\end{table}
+
+Các công trình trên cho thấy xu hướng hiện nay của SER tập trung vào việc khai thác các mô hình tiền huấn luyện và cơ chế hợp nhất đặc trưng theo tầng (hierarchical fusion), nhằm cải thiện khả năng nhận dạng cảm xúc trong ngữ cảnh hội thoại tự nhiên.

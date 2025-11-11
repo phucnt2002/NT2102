@@ -1,0 +1,461 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{Zeng2025-aq}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=4ccd5f012ae4e2c40dfd47a155909fab}{%
+           family={Zeng},
+           familyi={Z\bibinitperiod},
+           given={Chi},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7fd87d1f7807e760307a1a8b6d830269}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Jialing},
+           giveni={J\bibinitperiod}}}%
+        {{hash=dc4712b0e4d3c68c579b2c3d51109ea9}{%
+           family={Habibi},
+           familyi={H\bibinitperiod},
+           given={Abbas},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group UK London}%
+      }
+      \strng{namehash}{8c2571b442218181b20baee51291113b}
+      \strng{fullhash}{8c2571b442218181b20baee51291113b}
+      \strng{bibnamehash}{8c2571b442218181b20baee51291113b}
+      \strng{authorbibnamehash}{8c2571b442218181b20baee51291113b}
+      \strng{authornamehash}{8c2571b442218181b20baee51291113b}
+      \strng{authorfullhash}{8c2571b442218181b20baee51291113b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Reports}
+      \field{number}{1}
+      \field{title}{Speech emotion recognition based on a stacked autoencoders optimized by {PSO} based grass fibrous root optimization}
+      \field{volume}{15}
+      \field{year}{2025}
+      \field{pages}{26158}
+      \range{pages}{1}
+    \endentry
+    \entry{ULGENSONMEZ2024200351}{article}{}
+      \name{author}{2}{}{%
+        {{hash=68db2acf82ba96e604060da8ae5a0e9f}{%
+           family={{ÜLGEN SÖNMEZ}},
+           familyi={Ü\bibinitperiod},
+           given={Yeşim},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=f31c8496eb2814471893755b8929000f}{%
+           family={VAROL},
+           familyi={V\bibinitperiod},
+           given={Asaf},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \strng{fullhash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \strng{bibnamehash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \strng{authorbibnamehash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \strng{authornamehash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \strng{authorfullhash}{501f25faaf7b1d4475dd7690ad550fcd}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2667-3053}
+      \field{journaltitle}{Intelligent Systems with Applications}
+      \field{title}{In-depth investigation of speech emotion recognition studies from past to present –The importance of emotion recognition from speech signal for AI–}
+      \field{volume}{22}
+      \field{year}{2024}
+      \field{pages}{200351}
+      \range{pages}{1}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.iswa.2024.200351
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2667305324000279
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2667305324000279
+      \endverb
+      \keyw{Artificial intelligence,Machine-learning methods,Speech emotion recognition}
+    \endentry
+    \entry{phobert}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=ad57a037e606b62c0d33d3d410da3e35}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Dat\bibnamedelima Quoc},
+           giveni={D\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=d6daad0fe5e333283760125e3f89966e}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Anh\bibnamedelima Tuan},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1687d6b8c6e12264b78592abd4eb8115}
+      \strng{fullhash}{1687d6b8c6e12264b78592abd4eb8115}
+      \strng{bibnamehash}{1687d6b8c6e12264b78592abd4eb8115}
+      \strng{authorbibnamehash}{1687d6b8c6e12264b78592abd4eb8115}
+      \strng{authornamehash}{1687d6b8c6e12264b78592abd4eb8115}
+      \strng{authorfullhash}{1687d6b8c6e12264b78592abd4eb8115}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Findings of the Association for Computational Linguistics: EMNLP 2020}
+      \field{title}{{PhoBERT: Pre-trained language models for Vietnamese}}
+      \field{year}{2020}
+      \field{pages}{1037\bibrangedash 1042}
+      \range{pages}{6}
+    \endentry
+    \entry{GomezSirvent2025}{article}{}
+      \name{author}{5}{}{%
+        {{hash=1370ec6f9fb160e5fd27ebd5be566955}{%
+           family={Gómez-Sirvent},
+           familyi={G\bibinithyphendelim S\bibinitperiod},
+           given={José\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=7d3170a1e453b405fb02a029906f9312}{%
+           family={López\bibnamedelimb de\bibnamedelimb la\bibnamedelima Rosa},
+           familyi={L\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim l\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Francisco},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c04c7ac31522bae597ae01516d1cceac}{%
+           family={Sánchez-Reolid},
+           familyi={S\bibinithyphendelim R\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=89a36af1ac86defc66be16c0e31cc115}{%
+           family={Sánchez-Reolid},
+           familyi={S\bibinithyphendelim R\bibinitperiod},
+           given={Roberto},
+           giveni={R\bibinitperiod}}}%
+        {{hash=1f4fc276d63797e2508af5eec3599b97}{%
+           family={Fernández-Caballero},
+           familyi={F\bibinithyphendelim C\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c3463338195218edbe5afc3d4469d109}
+      \strng{fullhash}{19ce117a05020bccfe0a85e9fc546bdd}
+      \strng{bibnamehash}{c3463338195218edbe5afc3d4469d109}
+      \strng{authorbibnamehash}{c3463338195218edbe5afc3d4469d109}
+      \strng{authornamehash}{c3463338195218edbe5afc3d4469d109}
+      \strng{authorfullhash}{19ce117a05020bccfe0a85e9fc546bdd}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Speech emotion recognition has become increasingly important in a wide range of applications, driven by the development of large transformer-based natural language processing models. However, the large size of these architectures limits their usability, which has led to a growing interest in smaller models. In this paper, we evaluate nineteen of the most popular small language models for the text and audio modalities for speech emotion recognition on the IEMOCAP dataset. Based on their cross-validation accuracy, the best architectures were selected to create ensemble models to evaluate the effect of combining audio and text, as well as the effect of incorporating contextual information on model performance. The experiments conducted showed a significant increase in accuracy with the inclusion of contextual information and the combination of modalities. The results obtained were highly competitive, outperforming numerous recent approaches. The proposed ensemble model achieved an accuracy of 82.12% on the IEMOCAP dataset, outperforming several recent approaches. These results demonstrate the effectiveness of ensemble methods for improving speech emotion recognition performance, and highlight the feasibility of training multiple small language models on consumer-grade computers.}
+      \field{issn}{2076-3417}
+      \field{journaltitle}{Applied Sciences}
+      \field{number}{14}
+      \field{title}{Small Language Models for Speech Emotion Recognition in Text and Audio Modalities}
+      \field{volume}{15}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3390/app15147730
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2076-3417/15/14/7730
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2076-3417/15/14/7730
+      \endverb
+    \endentry
+    \entry{VNEMOSDataset}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=ed55afd78e99666c7eb5a3967923f0b5}{%
+           family={N.D},
+           familyi={N\bibinitperiod},
+           given={Quang-Anh},
+           giveni={Q\bibinithyphendelim A\bibinitperiod}}}%
+        {{hash=cf564adaa3bbba816bd0149a504de04c}{%
+           family={Ha},
+           familyi={H\bibinitperiod},
+           given={Manh-Hung},
+           giveni={M\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=227f5fb5be9e5e616f37f984c3c8abf6}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Quynh-Chi},
+           giveni={Q\bibinithyphendelim C\bibinitperiod}}}%
+        {{hash=4f2fc2f145ba2dcaea72c4137e202fd7}{%
+           family={Thi},
+           familyi={T\bibinitperiod},
+           given={Thu},
+           giveni={T\bibinitperiod}}}%
+        {{hash=24913f92b68f37a4de98df9e2a471089}{%
+           family={Vu},
+           familyi={V\bibinitperiod},
+           given={Quan},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=9e3ae72eebdf3853d7f5a9c6f57e57f4}{%
+           family={Do},
+           familyi={D\bibinitperiod},
+           given={Duc},
+           giveni={D\bibinitperiod}}}%
+        {{hash=44249bd9cbd7bd114df79fe7d53d2abb}{%
+           family={Chinh},
+           familyi={C\bibinitperiod},
+           given={Nguyen},
+           giveni={N\bibinitperiod}}}%
+        {{hash=62dcfed1df532665b738878db66d504a}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Dinh\bibnamedelima Thai},
+           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{6006f3fc1df06a506bf818a10c7f67b6}
+      \strng{fullhash}{bf24c8020358d602f49ac5f54c03571e}
+      \strng{bibnamehash}{6006f3fc1df06a506bf818a10c7f67b6}
+      \strng{authorbibnamehash}{6006f3fc1df06a506bf818a10c7f67b6}
+      \strng{authornamehash}{6006f3fc1df06a506bf818a10c7f67b6}
+      \strng{authorfullhash}{bf24c8020358d602f49ac5f54c03571e}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{06}
+      \field{title}{VNEMOS: Vietnamese Speech Emotion Inference Using Deep Neural Networks}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1109/icdv61346.2024.10616411
+      \endverb
+    \endentry
+    \entry{UITVSMECDataset}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=c9cb5052f5594e3aa98a2e927b30da2a}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Kim\bibnamedelimb Thi\bibnamedelima Thuy},
+           giveni={K\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=41cf318a22fb1f07f0f832a87bf5bfa6}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Huyen\bibnamedelimb Thi\bibnamedelima Minh},
+           giveni={H\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=08df502413c87f7b36477f5cd52da75c}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Son\bibnamedelima Bao},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {European Language Resources Association (ELRA)}%
+      }
+      \strng{namehash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \strng{fullhash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \strng{bibnamehash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \strng{authorbibnamehash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \strng{authornamehash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \strng{authorfullhash}{babb044fd2c7d8f3daaaf6a4fa28c90f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 12th Language Resources and Evaluation Conference (LREC 2020)}
+      \field{title}{UIT-VSMEC: A Vietnamese Social Media Emotion Corpus for Text Classification}
+      \field{year}{2020}
+      \field{pages}{2458\bibrangedash 2466}
+      \range{pages}{9}
+      \verb{urlraw}
+      \verb https://aclanthology.org/2020.lrec-1.299/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2020.lrec-1.299/
+      \endverb
+    \endentry
+    \entry{Gondohanindijo2023}{article}{}
+      \name{author}{5}{}{%
+        {{hash=6283bf28c70f356ffef38b14449035a2}{%
+           family={Gondohanindijo},
+           familyi={G\bibinitperiod},
+           given={Jutono},
+           giveni={J\bibinitperiod}}}%
+        {{hash=094be595c3fc085bd81b567d7fa0b20e}{%
+           family={Muljono},
+           familyi={M\bibinitperiod}}}%
+        {{hash=0f3cefb882a2a7a1db67bb22f86afae1}{%
+           family={Noersasongko},
+           familyi={N\bibinitperiod},
+           given={Edi},
+           giveni={E\bibinitperiod}}}%
+        {{hash=e0ace53a07496747a98577d5dd71c5d2}{%
+           family={Pujiono},
+           familyi={P\bibinitperiod}}}%
+        {{hash=923eef0b3549dc7aeca93e98aba06491}{%
+           family={Setiadi},
+           familyi={S\bibinitperiod},
+           given={De\bibnamedelima Rosal\bibnamedelima Moses},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {The Science}%
+        {Information Organization}%
+      }
+      \strng{namehash}{5b53c4547dbbb468a3b189d6c2ba50f4}
+      \strng{fullhash}{8f0041fdc8b859e2bc9e61257fcb77dc}
+      \strng{bibnamehash}{5b53c4547dbbb468a3b189d6c2ba50f4}
+      \strng{authorbibnamehash}{5b53c4547dbbb468a3b189d6c2ba50f4}
+      \strng{authornamehash}{5b53c4547dbbb468a3b189d6c2ba50f4}
+      \strng{authorfullhash}{8f0041fdc8b859e2bc9e61257fcb77dc}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Advanced Computer Science and Applications}
+      \field{number}{6}
+      \field{title}{Multi-Features Audio Extraction for Speech Emotion Recognition Based on Deep Learning}
+      \field{volume}{14}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.14569/IJACSA.2023.0140623
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.14569/IJACSA.2023.0140623
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.14569/IJACSA.2023.0140623
+      \endverb
+    \endentry
+    \entry{Alghifari2019VAD}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=0a7af9d0d2f47ade81a789efdc689c81}{%
+           family={Alghifari},
+           familyi={A\bibinitperiod},
+           given={Muhammad\bibnamedelima Fahreza},
+           giveni={M\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=2a2b14b15fd13a5224acdf23b74b764a}{%
+           family={Lestari},
+           familyi={L\bibinitperiod},
+           given={Dessi\bibnamedelima Puji},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=93e5a5d50e24f3869a1305f4d3439556}{%
+           family={Wijaya},
+           familyi={W\bibinitperiod},
+           given={I\bibnamedelima Gede\bibnamedelimb Pasek\bibnamedelima Suta},
+           giveni={I\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \strng{fullhash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \strng{bibnamehash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \strng{authorbibnamehash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \strng{authornamehash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \strng{authorfullhash}{1085dd1e90de8bcd2a320561ee42ada3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper evaluates the effect of VAD preprocessing in speech emotion recognition and shows that VAD improves recognition accuracy by 3.7\%.}
+      \field{booktitle}{Proceedings of the 2019 International Conference on Information and Communications Technology (ICOIACT)}
+      \field{title}{On the Use of Voice Activity Detection in Speech Emotion Recognition}
+      \field{year}{2019}
+      \field{pages}{180\bibrangedash 185}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICOIACT46704.2019.8938469
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/340098690_On_the_use_of_voice_activity_detection_in_speech_emotion_recognition
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/340098690_On_the_use_of_voice_activity_detection_in_speech_emotion_recognition
+      \endverb
+    \endentry
+    \entry{MFHCA2024}{misc}{}
+      \name{author}{3}{}{%
+        {{hash=abb66f0307a170a69a9e1032b9db079e}{%
+           family={Jiao},
+           familyi={J\bibinitperiod},
+           given={Xinxin},
+           giveni={X\bibinitperiod}}}%
+        {{hash=2299f5135da443f9f57c9c58cb45920a}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Liejun},
+           giveni={L\bibinitperiod}}}%
+        {{hash=cad64384d89cf58bc65fbee9c79d125b}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Yinfeng},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{6987acf93a674ca2bdaa851ed232b810}
+      \strng{fullhash}{6987acf93a674ca2bdaa851ed232b810}
+      \strng{bibnamehash}{6987acf93a674ca2bdaa851ed232b810}
+      \strng{authorbibnamehash}{6987acf93a674ca2bdaa851ed232b810}
+      \strng{authornamehash}{6987acf93a674ca2bdaa851ed232b810}
+      \strng{authorfullhash}{6987acf93a674ca2bdaa851ed232b810}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.SD}
+      \field{eprinttype}{arXiv}
+      \field{title}{MFHCA: Enhancing Speech Emotion Recognition Via Multi-Spatial Fusion and Hierarchical Cooperative Attention}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2404.13509
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2404.13509
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2404.13509
+      \endverb
+    \endentry
+    \entry{Normalisation}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=074d0dd9f61391a7f4e1942dd5d7da6b}{%
+           family={Sefara},
+           familyi={S\bibinitperiod},
+           given={Tshephisho},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \strng{fullhash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \strng{bibnamehash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \strng{authorbibnamehash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \strng{authornamehash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \strng{authorfullhash}{074d0dd9f61391a7f4e1942dd5d7da6b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{The Effects of Normalisation Methods on Speech Emotion Recognition}
+      \field{year}{2019}
+      \field{pages}{1\bibrangedash 8}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/IMITEC45504.2019.9015895
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

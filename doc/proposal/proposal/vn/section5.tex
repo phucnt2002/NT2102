@@ -1,0 +1,35 @@
+\renewcommand{\thesection}{5}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\section{Kế hoạch thực hiện}
+\label{planing}
+
+Thời gian thực hiện đề tài là \textbf{6 tháng}.  
+
+\subsection{Biểu đồ Gantt kế hoạch thực hiện}
+
+\begin{figure}[H]
+\centering
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=1.2cm,          
+    y unit chart=1cm,      
+    y unit title=0.8cm,    
+    bar height=0.7,        
+    title height=1,
+]{1}{6}
+    \gantttitle{Tháng}{6} \\
+    \gantttitlelist{1,...,6}{1} \\
+
+    \ganttbar{Thu thập và tiền xử lý dữ liệu}{1}{2} \\
+    \ganttbar{Phát triển mô hình}{3}{5} \\
+    \ganttbar{Đánh giá và giải thích mô hình}{5}{6} \\
+    \ganttbar{Hoàn thiện báo cáo và chuẩn bị bảo vệ}{6}{6}
+
+\end{ganttchart}
+\caption{Biểu đồ Gantt kế hoạch thực hiện đề tài trong 6 tháng}
+\label{fig:gantt-plan}
+\end{figure}
+
+
+
