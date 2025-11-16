@@ -1,21 +1,25 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is 'main.blg'
-[115] biber-MSWIN64:340> INFO - === 
-[160] Biber.pm:419> INFO - Reading 'main.bcf'
-[260] Biber.pm:979> INFO - Found 11 citekeys in bib section 0
-[274] Biber.pm:4419> INFO - Processing section 0
-[286] Biber.pm:4610> INFO - Looking for bibtex file 'references/chapter-1.bib' for section 0
-[369] bibtex.pm:1713> INFO - LaTeX decoding ...
-[388] bibtex.pm:1519> INFO - Found BibTeX data source 'references/chapter-1.bib'
-[392] Biber.pm:4610> INFO - Looking for bibtex file 'references/chapter-2.bib' for section 0
-[463] bibtex.pm:1713> INFO - LaTeX decoding ...
-[471] bibtex.pm:1519> INFO - Found BibTeX data source 'references/chapter-2.bib'
-[474] Biber.pm:4610> INFO - Looking for bibtex file 'references/datareport.bib' for section 0
-[551] bibtex.pm:1713> INFO - LaTeX decoding ...
-[577] bibtex.pm:1519> INFO - Found BibTeX data source 'references/datareport.bib'
-[651] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[651] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[651] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
-[651] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
-[663] bbl.pm:660> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[669] bbl.pm:763> INFO - Output to main.bbl
+[108] biber-MSWIN64:340> INFO - === 
+[155] Biber.pm:419> INFO - Reading 'main.bcf'
+[254] Biber.pm:979> INFO - Found 11 citekeys in bib section 0
+[265] Biber.pm:4419> INFO - Processing section 0
+[275] Biber.pm:4610> INFO - Looking for bibtex file 'references/chapter-1.bib' for section 0
+[361] bibtex.pm:1713> INFO - LaTeX decoding ...
+[381] bibtex.pm:1519> INFO - Found BibTeX data source 'references/chapter-1.bib'
+[384] Biber.pm:4610> INFO - Looking for bibtex file 'references/chapter-2.bib' for section 0
+[460] bibtex.pm:1713> INFO - LaTeX decoding ...
+[468] bibtex.pm:1519> INFO - Found BibTeX data source 'references/chapter-2.bib'
+[471] Biber.pm:4610> INFO - Looking for bibtex file 'references/datareport.bib' for section 0
+[548] bibtex.pm:1713> INFO - LaTeX decoding ...
+[573] bibtex.pm:1519> INFO - Found BibTeX data source 'references/datareport.bib'
+[638] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[638] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[638] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[638] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[646] bbl.pm:660> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[652] bbl.pm:763> INFO - Output to main.bbl
+[659] Biber.pm:131> WARN - I didn't find a database entry for 'alkahtani2021botnet' (section 0)
+[659] Biber.pm:131> WARN - I didn't find a database entry for 'myakala2025privacy' (section 0)
+[659] Biber.pm:131> WARN - I didn't find a database entry for 'mdpi2023cross' (section 0)
+[659] Biber.pm:133> INFO - WARNINGS: 3

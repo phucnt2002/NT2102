@@ -2,45 +2,29 @@
 \renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
 \section{Giới thiệu đề tài}
 \label{summary}
+Sự phát triển mạnh mẽ của \textit{Internet of Things} (IoT) đang tạo ra một hệ sinh thái rộng lớn gồm hàng tỷ thiết bị thông minh hoạt động trong nhiều lĩnh vực như nhà thông minh, chăm sóc sức khỏe, giao thông, an ninh và công nghiệp. Tuy nhiên, chính sự kết nối rộng rãi này khiến IoT trở thành mục tiêu hấp dẫn cho nhiều hình thức tấn công mạng. Các báo cáo chỉ ra rằng số lượng tấn công vào thiết bị IoT tăng nhanh trong những năm gần đây, đặc biệt là các tấn công từ botnet như \textit{Mirai} và \textit{Bashlite}, gây ra những loại tấn công phổ biến như DoS/DDoS, flooding hoặc quét lỗ hổng. Những tấn công này có thể làm gián đoạn dịch vụ, chiếm quyền điều khiển thiết bị hoặc tiêu hao tài nguyên mạng.
 
-Nhận dạng cảm xúc trong giọng nói (Speech Emotion Recognition - SER) là bài toán phân loại tự động trạng thái cảm xúc của người nói từ tín hiệu âm thanh. 
-Đầu vào của hệ thống là file âm thanh giọng nói tiếng Việt, đầu ra là nhãn cảm xúc (vui, buồn, giận dữ, lo lắng, bất ngờ). 
-Đề tài được chọn do tính ứng dụng cao trong các lĩnh vực như; Theo nghiên cứu của Chi Zeng et al. \cite{Zeng2025-aq} các hệ thống như tương tác giữa người - máy hiện đại, 
-nghiên cứu của Yeşim {ÜLGEN SÖNMEZ} \textit{et al.} \cite{ULGENSONMEZ2024200351} chỉ ra rằng SER có ứng dụng rộng trong y học, 
-dịch vụ khách hàng và robot, cùng với đó Dat Quoc Nguyen and Anh Tuan Nguyen \cite{phobert} cho ra đời model PhoBERT cho tiếng Việt đạt độ chính xác 94.22\% khẳng định khả năng áp dụng SER trong giao tiếp tự nhiên. 
-Đề tài hướng đến xây dựng mô hình SER độc lập người nói bằng cách kết hợp:
-\begin{itemize}
-    \item \textbf{Đặc trưng âm thanh sâu}: log-Mel Spectrogram và HuBERT để trích xuất thông tin tần số – thời gian và ngữ cảnh giọng nói.
-    \item \textbf{Ngữ cảnh hội thoại}: PhoBERT và Transformer để học mối quan hệ giữa các lượt lời nói.
-    \item \textbf{Hợp nhất đặc trưng}: Hierarchical Cooperative Attention (HCA) để kết hợp âm thanh và ngữ cảnh.
-    \item \textbf{Phân loại}: Lớp Softmax để dự đoán nhãn cảm xúc cuối cùng.
-\end{itemize}
+Bộ dữ liệu \textit{N-BaIoT}, được sử dụng trong nghiên cứu gốc và trong đề tài này, bao gồm 115 đặc trưng thống kê được trích xuất từ các luồng gói tin mạng của nhiều thiết bị IoT (như camera, doorbell, webcam, baby monitor…). Dữ liệu được tạo bằng cách tiêm hai họ tấn công botnet phổ biến nhất là Mirai và Bashlite, với 10 loại tấn công chi tiết như \textit{scan, ack flooding, syn flooding, junk, combo, UDP flooding}… Bộ dữ liệu này cung cấp nền tảng chuẩn để đánh giá hiệu quả của các thuật toán ML/DL trong bài toán phát hiện tấn công IoT.
+
+Trong nghiên cứu của Kim \textit{et al.}~\cite{app10197009}, các tác giả sử dụng nhiều thuật toán học máy như Naïve Bayes, KNN, Decision Tree, Random Forest và một số mô hình học sâu như CNN, RNN và LSTM. Kết quả cho thấy các mô hình như Random Forest và CNN đạt hiệu quả rất cao đối với cả bài toán phân loại nhị phân (benign/attack) và phân loại đa lớp (11 lớp: 10 tấn công + 1 benign). Đây là cơ sở quan trọng định hướng việc lựa chọn mô hình cho đồ án này.
+
+Trong phạm vi đồ án môn học, do giới hạn về tài nguyên tính toán và thời gian xử lý, đề tài tập trung vào việc phát hiện tấn công IoT dựa trên một tập con của bộ dữ liệu N-BaIoT, cụ thể là 11 tệp dữ liệu tương ứng với 1 lớp \textit{benign} (bình thường) và 10 lớp tấn công botnet thuộc hai họ phổ biến là \textit{Bashlite (gafgyt)} và \textit{Mirai}.
 \newpage
-
 \subsection{Các nghiên cứu liên quan đến đề tài}
 \label{related_work}
 
-Các công trình này tập trung vào các hướng nghiên cứu chính như: 
-(i) sử dụng đặc trưng học sâu từ các mô hình tiền huấn luyện (HuBERT, PhoBERT), 
-(ii) học ngữ cảnh hội thoại bằng Transformer và Attention, 
-và (iii) hợp nhất đa đặc trưng bằng cơ chế Hierarchical Cooperative Attention (HCA).
-
 \begin{table}[H]
 \centering
-\caption{Tổng hợp các công trình nghiên cứu liên quan (Literature Matrix)}
+\caption{Literature Matrix: Các nghiên cứu về phát hiện tấn công IoT sử dụng N-BaIoT Dataset}
 \label{tab:literature_matrix}
-\resizebox{\textwidth}{!}{
-\begin{tabular}{|c|p{3.5cm}|p{4cm}|p{2.5cm}|p{3cm}|p{3cm}|}
+\scriptsize
+\begin{tabular}{|p{0.6cm}|p{2.2cm}|p{2.8cm}|p{2.2cm}|p{2.8cm}|p{2.5cm}|}
 \hline
 \textbf{STT} & \textbf{Tác giả / Năm} & \textbf{Phương pháp / Mô hình chính} & \textbf{Dữ liệu sử dụng} & \textbf{Kết quả chính} & \textbf{Liên quan đến đề tài} \\ \hline
-1 & Chi Zeng \textit{et al.} (2025) \cite{Zeng2025-aq} & Khảo sát toàn diện về SER: từ đặc trưng thủ công (MFCC, prosody) đến học sâu (CNN, Transformer, HuBERT). & IEMOCAP, RAVDESS, Emo-DB & Xác định xu hướng dùng HuBERT và Transformer trong SER hiện đại. & Nền tảng lý thuyết và xu hướng nghiên cứu cho mô hình SER kết hợp HCA. \\ \hline
-2 & Yeşim Ülgen Sönmez \textit{et al.} (2024) \cite{ULGENSONMEZ2024200351} & Khảo sát toàn diện về SER: từ các phương pháp cổ điển đến học sâu (CNN, LSTM); so sánh các classifier trên EMO-DB, RAVDESS, SAVEE, EMOVO. & EMO-DB, RAVDESS, SAVEE, EMOVO & Phương pháp học sâu cho kết quả tốt hơn, nhưng phương pháp cổ điển quan trọng trong xác định đặc trưng định nghĩa speech. & Nền tảng lý thuyết và xu hướng phương pháp SER từ quá khứ đến hiện tại. \\ \hline
-3 & Dat Quoc Nguyen and Anh Tuan Nguyen (2020) \cite{phobert} & PhoBERT – mô hình ngôn ngữ tiền huấn luyện cho tiếng Việt. & VLSP, UIT-VSFC, ViCTSD & Accuracy đạt 94.22\% trên các tác vụ NLP tiếng Việt. & Nền tảng ngữ cảnh hội thoại tiếng Việt trong SER. \\ \hline
-4 & W. Chen \textit{et al.} (2023) \cite{Chen2023DST} & Deformable Speech Transformer (DST) với attention window điều kiện theo đầu vào. & IEMOCAP, MELD & Cải thiện khả năng học đặc trưng cảm xúc đa độ phân giải. & Hỗ trợ hướng “đặc trưng học sâu + Transformer” trong đề tài. \\ \hline
-5 & Wang \textit{et al.} (2023) \cite{wang2023emotionperception} & Speech Emotion Recognition based on Emotion Perception: mô hình học sâu kết hợp phân loại và hồi quy để nắm bắt mức độ cảm xúc. & RAVDESS, EMO-DB, SAVEE & Cải thiện độ chính xác 6–8\% so với CNN và BiLSTM truyền thống. & Củng cố hướng “học sâu + đặc trưng cảm xúc” cho SER trong đề tài. \\ \hline
-
+1 & Yair Meidan \textit{et al.} (2018) \cite{IOTautoencoders} & Deep Autoencoders cho phát hiện anomaly dựa trên network; phát triển hệ thống phát hiện tức thời. & N-BaIoT: 9 thiết bị IoT, 2 botnet (Mirai, BASHLITE), 10 loại tấn công + 1 benign class & Đạt 100\% TPR (True Positive Rate); FPR rất thấp; phát hiện tấn công real-time. & Nền tảng gốc: tạo dataset N-BaIoT, chứng minh deep autoencoder hiệu quả trong phát hiện botnet IoT. \\ \hline
+2 & Jiyeon Kim \textit{et al.} (2020) \cite{app10197009} & So sánh toàn diện 5 thuật toán ML (Naïve Bayes, KNN, LR, DT, RF) vs 3 mô hình DL (CNN, RNN, LSTM); per-device models. & N-BaIoT: 4 thiết bị (Doorbell Ennio, Baby Monitor, Security Camera, Webcam); phân loại nhị phân và 11 lớp. & RF và DT đạt F1-score gần 1.0; CNN vượt trội RNN/LSTM; độ chính xác >99\% trên cả hai bài toán. & Cơ sở so sánh ML vs DL: hướng dẫn lựa chọn mô hình; chứng minh CNN tốt cho phân loại đa lớp. \\ \hline
+3 & Saleh Alkahtani, Ghalib Aldhyani (2021) \cite{alkahtani2021botnet} & Mô hình hybrid CNN-LSTM kết hợp; trích xuất đặc trưng tại nhiều khoảng thời gian (100ms, 500ms, 10s, 1min, 10min); phát hiện zero-day. & N-BaIoT: 9 thiết bị IoT, 155 đặc trưng mạng; Mirai và Gafgyt botnet. & Doorbell (Danminin): 90.88\%; Doorbell (Ennio): 88.77\%; Thermostat: 88.53\% accuracy. & Hướng hybrid DL: kết hợp CNN (spatial) + LSTM (temporal) cho phát hiện tấn công động; xử lý zero-day attacks. \\ \hline
+4 & Myakala P.K., Kamatala S., Bura C. (2025) \cite{myakala2025privacy} & Federated Learning (FL) với Federated Averaging (FedAvg); gradient sparsification (Top-20\%) + 8-bit quantization; bảo vệ privacy. & N-BaIoT: Mirai và Gafgyt; đánh giá IID và non-IID data; nhiều client (thiết bị IoT). & IID: 97.5\% accuracy; non-IID (highly skewed): 95.2\%; giảm chi phí truyền thông 80\%. & Hướng FL cho IoT: giải quyết privacy concerns, phù hợp GDPR; thiết bị IoT giữ dữ liệu cục bộ, chỉ truyền updates. \\ \hline
+5 & MDPI Applied Sciences (2023) \cite{mdpi2023cross} & Cross-Device Deep Autoencoders: huấn luyện một mô hình duy nhất cho nhiều thiết bị (all-in-one approach); lightweight, scalable. & N-BaIoT: 13 thiết bị IoT; Mirai và Bashlite; 115 network features; thiết kế cho resource-constrained devices. & Độ chính xác cao trên tất cả thiết bị; giảm chi phí huấn luyện so với per-device models; dễ triển khai thực tế. & Hướng scalability: giải quyết vấn đề one-model-per-device; phù hợp IoT phân tán thực tế; hỗ trợ mô hình lightweight. \\ \hline
 \end{tabular}
-}
 \end{table}
-
-Các công trình trên cho thấy xu hướng hiện nay của SER tập trung vào việc khai thác các mô hình tiền huấn luyện và cơ chế hợp nhất đặc trưng theo tầng (hierarchical fusion), nhằm cải thiện khả năng nhận dạng cảm xúc trong ngữ cảnh hội thoại tự nhiên.

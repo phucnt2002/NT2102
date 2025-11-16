@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.10.26)  11 NOV 2025 12:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.10.26)  16 NOV 2025 12:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1595,7 +1595,29 @@ Package biblatex Info: Automatic encoding selection.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
-(main.bbl)
+(main.bbl
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                alkahtani2021botnet
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                mdpi2023cross
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                myakala2025privacy
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+)
 Package biblatex Info: Reference section=0 on input line 45.
 Package biblatex Info: Reference segment=0 on input line 45.
 LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 47.
@@ -1637,10 +1659,6 @@ Package pdftex.def Info: imgs/UIT-logo.png  used on input line 47.
  [1
 
 {C:/Users/DELL/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/vntex/t5.enc} <./imgs/vnu_logo.png> <./imgs/UIT-logo.png>] (proposal/vn/section1.tex
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 13.
- (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd
-File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-)
 
 Package fancyhdr Warning: \headheight is too small (17.5pt): 
 (fancyhdr)                Make it at least 18.49083pt, for example:
@@ -1650,395 +1668,502 @@ Package fancyhdr Warning: \headheight is too small (17.5pt):
 
 [2
 
-{C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/b/n/14.4 Li¶n quan
+]
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 21.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 21.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 21.
+
+Overfull \hbox (1.66817pt too wide) in paragraph at lines 23--23
+[]|\T5/ptm/b/n/10 STT| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--23
+[]|\T5/ptm/b/n/10 Dú li»u sû
+ []
+
+
+Underfull \hbox (badness 3260) in paragraph at lines 23--23
+[]|\T5/ptm/b/n/10 Li¶n quan ^^_¸n
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 cho ph¡t hi»n
+ []
+
+
+Underfull \hbox (badness 4108) in paragraph at lines 24--24
+\T5/ptm/m/n/10 anomaly düa tr¶n
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\T5/ptm/m/n/10 N-BaIoT: 9
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 bot-net (Mi-rai,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 BASH-LITE),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 10 lo¤i t§n
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 24--24
+\T5/ptm/m/n/10 cæng + 1 be-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\T5/ptm/m/n/10 ^^^¤t 100% TPR
  []
 
 
-Underfull \hbox (badness 8189) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 v· SER: tø ^^_°c
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 (True Pos-i-tive
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 tr÷ng thõ cæng
+Underfull \hbox (badness 1769) in paragraph at lines 24--24
+\T5/ptm/m/n/10 dataset N-BaIoT,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 (MFCC, prosody)
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\T5/ptm/m/n/10 qu£ trong ph¡t
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 Trans-former, Hu-
+Underfull \hbox (badness 1264) in paragraph at lines 25--25
+[]|\T5/ptm/m/n/10 Jiyeon Kim \T5/ptm/m/it/10 et
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 IEMOCAP,
+Underfull \hbox (badness 3657) in paragraph at lines 25--25
+\T5/ptm/m/n/10 5 thuªt to¡n ML
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 RAVDESS,
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 (Na[]^^Yve Bayes,
  []
 
 
-Underfull \hbox (badness 4156) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 X¡c ^^_ành xu
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 KNN, LR, DT,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 h÷îng dòng
+Underfull \hbox (badness 5022) in paragraph at lines 25--25
+\T5/ptm/m/n/10 DL (CNN, RNN,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 Hu-BERT v 
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+[]|\T5/ptm/m/n/10 N-BaIoT: 4
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 Trans-former
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 bell En-nio,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 trong SER
+Underfull \hbox (badness 2582) in paragraph at lines 25--25
+\T5/ptm/m/n/10 Baby Mon-i-tor,
  []
 
 
-Underfull \hbox (badness 8189) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 N·n t£ng lþ
+Underfull \hbox (badness 2426) in paragraph at lines 25--25
+\T5/ptm/m/n/10 Se-cu-rity Cam-
  []
 
 
-Underfull \hbox (badness 4193) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 thuy¸t v  xu
+Underfull \hbox (badness 2617) in paragraph at lines 25--25
+\T5/ptm/m/n/10 era, We-b-cam);
  []
 
 
-Underfull \hbox (badness 2564) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 h÷îng nghi¶n
+Underfull \hbox (badness 4132) in paragraph at lines 25--25
+\T5/ptm/m/n/10 ph¥n lo¤i nhà
  []
 
 
-Underfull \hbox (badness 7468) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 cùu cho mæ
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+[]|\T5/ptm/m/n/10 RF v  DT ^^_¤t
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Ye[]im []Ulgen
+Underfull \hbox (badness 3838) in paragraph at lines 25--25
+\T5/ptm/m/n/10 F1-score g¦n 1.0;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 S[]onmez \T5/ptm/m/it/14.4 et al.
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 CNN v÷ñt trëi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 v· SER: tø c¡c
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 RNN/LSTM; ^^_ë
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ph÷ìng ph¡p cê
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+\T5/ptm/m/n/10 ch½nh x¡c >99%
  []
 
 
-Underfull \hbox (badness 1939) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ^^_iºn ^^_¸n håc s¥u
+LaTeX Warning: Citation 'alkahtani2021botnet' on page 3 undefined on input line 26.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T5/ptm/m/n/10 Saleh Alka-h-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 tani, Ghalib
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 Ald-hyani
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 (2021)
+ []
+
+
+Overfull \hbox (31.96402pt too wide) in paragraph at lines 26--26
+\T5/ptm/m/n/10 [[]]| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T5/ptm/m/n/10 Mæ h¼nh hy-brid
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 CNN-LSTM k¸t
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 tr÷ng t¤i nhi·u
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 (CNN, LSTM);
+Underfull \hbox (badness 7133) in paragraph at lines 26--26
+\T5/ptm/m/n/10 kho£ng thíi gian
  []
 
 
-Underfull \hbox (badness 1946) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 so s¡nh c¡c clas-
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 (100ms, 500ms,
  []
 
 
-Underfull \hbox (badness 6775) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 si-fier tr¶n EMO-
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T5/ptm/m/n/10 N-BaIoT: 9
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 DB, RAVDESS,
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 thi¸t bà IoT,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 EMO-DB,
+Underfull \hbox (badness 1546) in paragraph at lines 26--26
+\T5/ptm/m/n/10 155 ^^_°c tr÷ng
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 RAVDESS,
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T5/ptm/m/n/10 Doorbell (Dan-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 SAVEE,
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 minin): 90.88%;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Ph÷ìng ph¡p
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 Door-bell (En-nio):
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 håc s¥u cho
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 88.77%; Ther-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 k¸t qu£ tèt
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 mo-stat: 88.53%
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 hìn, nh÷ng
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T5/ptm/m/n/10 H÷îng hy-brid
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ph÷ìng ph¡p
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 (tem-po-ral) cho
  []
 
 
-Underfull \hbox (badness 2111) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 cê ^^_iºn quan
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T5/ptm/m/n/10 ph¡t hi»n t§n
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 trång trong
+LaTeX Warning: Citation 'myakala2025privacy' on page 3 undefined on input line 27.
+
+
+Underfull \hbox (badness 6893) in paragraph at lines 27--27
+[]|\T5/ptm/m/n/10 Myakala P.K.,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 Ka-matala S.,
  []
 
 
-Underfull \hbox (badness 2556) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 x¡c ^^_ành ^^_°c
+Overfull \hbox (32.07402pt too wide) in paragraph at lines 27--27
+\T5/ptm/m/n/10 [[]]| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 tr÷ng ^^_ành
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 (FL) vîi Fed-er-
  []
 
 
-Underfull \hbox (badness 8189) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 N·n t£ng lþ
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 ated Av-er-ag-ing
  []
 
 
-Underfull \hbox (badness 4193) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 thuy¸t v  xu
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 (Fe-dAvg); gra-di-
  []
 
 
-Underfull \hbox (badness 2343) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ph¡p SER tø
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 ent spar-si-fi-ca-tion
  []
 
 
-Underfull \hbox (badness 4144) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 qu¡ khù ^^_¸n
+Underfull \hbox (badness 1067) in paragraph at lines 27--27
+\T5/ptm/m/n/10 (Top-20%) + 8-bit
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Dat Quoc
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 quan-ti-za-tion; b£o
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 Tuan Nguyen
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 v  Gafgyt;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 PhoBERT ^^U mæ
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 non-IID data;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 hu§n luy»n cho
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 nhi·u client
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 VLSP,
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+[]|\T5/ptm/m/n/10 IID: 97.5% ac-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 UIT-VSFC,
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 cu-racy; non-IID
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Accuracy ^^_¤t
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 (highly skewed):
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 94.22% tr¶n
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 95.2%; gi£m chi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 c¡c t¡c vö
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 ph½ truy·n thæng
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 NLP ti¸ng
+Underfull \hbox (badness 7814) in paragraph at lines 27--27
+[]|\T5/ptm/m/n/10 H÷îng FL cho
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ti¸ng Vi»t
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+\T5/ptm/m/n/10 IoT: gi£i quy¸t
  []
 
 
-Underfull \hbox (badness 1997) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 W. Chen \T5/ptm/m/it/14.4 et al.
+Underfull \hbox (badness 1102) in paragraph at lines 27--27
+\T5/ptm/m/n/10 phò hñp GDPR;
  []
 
 
-Underfull \hbox (badness 2119) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 vîi at-ten-tion win-
+Underfull \hbox (badness 1158) in paragraph at lines 27--27
+\T5/ptm/m/n/10 li»u cöc bë, ch¿
  []
+
 
+LaTeX Warning: Citation 'mdpi2023cross' on page 3 undefined on input line 28.
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 IEMOCAP,
+
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+[]|\T5/ptm/m/n/10 MDPI Ap-
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 n«ng håc ^^_°c
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 plied Sci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ^^_a ^^_ë ph¥n
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 ences (2023)
  []
 
 
-Underfull \hbox (badness 3375) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 s¥u + Trans-
+Overfull \hbox (7.81404pt too wide) in paragraph at lines 28--28
+\T5/ptm/m/n/10 [[]]| 
  []
 
 
-Underfull \hbox (badness 2181) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 former^^Q trong
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 Au-toen-coders:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Wang \T5/ptm/m/it/14.4 et al.
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 in-one ap-proach);
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Speech Emo-tion
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 lightweight, scal-
  []
 
 
-Underfull \hbox (badness 3930) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 Recog-ni-tion based
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+[]|\T5/ptm/m/n/10 N-BaIoT:
  []
 
 
-Underfull \hbox (badness 1769) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 s¥u k¸t hñp ph¥n
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 13 thi¸t bà
  []
 
 
-Underfull \hbox (badness 3514) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 n­m b­t mùc ^^_ë
+Underfull \hbox (badness 4569) in paragraph at lines 28--28
+\T5/ptm/m/n/10 IoT; Mi-rai v 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 RAVDESS,
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 Bash-lite; 115
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 EMO-DB,
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 net-work fea-
  []
 
 
-Underfull \hbox (badness 4144) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 C£i thi»n ^^_ë
+Underfull \hbox (badness 2150) in paragraph at lines 28--28
+\T5/ptm/m/n/10 tures; thi¸t k¸
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 ch½nh x¡c
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 cho resource-
  []
 
 
-Underfull \hbox (badness 3333) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 6^^U8% so vîi
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 constrained
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 STM truy·n
+Underfull \hbox (badness 1173) in paragraph at lines 28--28
+[]|\T5/ptm/m/n/10 ^^^ë ch½nh x¡c cao
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\T5/ptm/m/n/14.4 Cõng cè
+Underfull \hbox (badness 2617) in paragraph at lines 28--28
+\T5/ptm/m/n/10 luy»n so vîi per-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 h÷îng ^^Phåc
+Underfull \hbox (badness 1708) in paragraph at lines 28--28
+\T5/ptm/m/n/10 device mod-els; d¹
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 s¥u + ^^_°c
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+[]|\T5/ptm/m/n/10 H÷îng scal-a-bil-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\T5/ptm/m/n/14.4 tr÷ng c£m
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 ^^_· one-model-
  []
 
-) (proposal/vn/section2.tex
 
-Package fancyhdr Warning: \headheight is too small (17.5pt): 
-(fancyhdr)                Make it at least 18.49083pt, for example:
-(fancyhdr)                \setlength{\headheight}{18.49083pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-0.99083pt}.
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\T5/ptm/m/n/10 per-device; phò
+ []
 
-[3]) (proposal/vn/section3.tex
+) (proposal/vn/section2.tex) (proposal/vn/section3.tex [3]
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 9.
+ (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+)
 LaTeX Font Info:    Trying to load font information for T5+cmtt on input line 15.
  (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/vntex\t5cmtt.fd
 File: t5cmtt.fd 1999/05/25 v2.5h Standard LaTeX font definitions
-) [4] [5]
-<./imgs/ser_model.png, id=99, 1264.725pt x 278.03876pt>
+) [4{C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [5]
+<./imgs/ser_model.png, id=91, 1264.725pt x 278.03876pt>
 File: ./imgs/ser_model.png Graphic file (type png)
 <use ./imgs/ser_model.png>
 Package pdftex.def Info: ./imgs/ser_model.png  used on input line 57.
 (pdftex.def)             Requested size: 386.95897pt x 85.06685pt.
- [6 <./imgs/ser_model.png>]) (proposal/vn/section4.tex
+ [6 <./imgs/ser_model.png>]) (proposal/vn/section4.tex) (proposal/vn/section5.tex
 
 Package fancyhdr Warning: \headheight is too small (17.5pt): 
 (fancyhdr)                Make it at least 18.49083pt, for example:
@@ -2046,19 +2171,9 @@ Package fancyhdr Warning: \headheight is too small (17.5pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-0.99083pt}.
 
-[7]) (proposal/vn/section5.tex) [8]
-Overfull \hbox (2.53316pt too wide) in paragraph at lines 75--75
-\T5/ptm/m/n/14.4 miza-tion''. In: vol. 15. 1. Na-ture Pub-lish-ing Group UK Lon-don, 2025, p. 26158. 
- []
-
-
-Overfull \hbox (0.99954pt too wide) in paragraph at lines 75--75
-[]\T5/ptm/m/n/14.4 Ye[]im []ULGEN S[]ONMEZ and Asaf VAROL. ``In-depth in-ves-ti-ga-tion of speech
- []
-
-
-Overfull \hbox (2.96223pt too wide) in paragraph at lines 75--75
-[]\T5/ptm/m/n/14.4 Weidong Chen et al. \T5/ptm/m/it/14.4 DST: De-formable Speech Trans-former for Emo-tion Recog-
+[7]) [8]
+Overfull \hbox (4.614pt too wide) in paragraph at lines 75--75
+[]\T5/ptm/m/n/14.4 Jutono Gon-do-hanindijo et al. ``Multi-Features Au-dio Ex-trac-tion for Speech Emo-
  []
 
 [9] [10] (main.aux)
@@ -2073,17 +2188,17 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 39767 strings out of 474485
- 757862 string characters out of 5744205
- 1945542 words of memory out of 5000000
- 61349 multiletter control sequences out of 15000+600000
- 610776 words of font info for 96 fonts, out of 8000000 for 9000
+ 39785 strings out of 474485
+ 757886 string characters out of 5744205
+ 1948542 words of memory out of 5000000
+ 61370 multiletter control sequences out of 15000+600000
+ 626885 words of font info for 123 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,15n,107p,1194b,1744s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,12n,107p,1418b,1744s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/vntex/urwvn/utmb8v.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/vntex/urwvn/utmr8v.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/vntex/urwvn/utmri8v.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/vntex/vnr/vntt12.pfb>
-Output written on main.pdf (10 pages, 254255 bytes).
+Output written on main.pdf (10 pages, 252775 bytes).
 PDF statistics:
- 227 PDF objects out of 1000 (max. 8388607)
- 56 named destinations out of 1000 (max. 500000)
+ 214 PDF objects out of 1000 (max. 8388607)
+ 53 named destinations out of 1000 (max. 500000)
  76 words of extra memory for PDF output out of 10000 (max. 10000000)
 

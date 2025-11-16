@@ -83,7 +83,7 @@
 
 \def\vnproposalname {
     \begin{center}
-        \Large\textbf{ĐỀ CƯƠNG NGHIÊN CỨU} \\
+        \Large\textbf{ĐỒ ÁN MÔN HỌC} \\
         \large\MakeUppercase{\textbf{\@proposaltype}} \\
         \vspace{3cm}
         {\large{\centering\MakeUppercase{\textbf{Tên đề tài: \@vntitle}}}} \\

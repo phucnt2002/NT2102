@@ -1,14 +1,14 @@
 # Fdb version 4
-["biber main"] 1762840603.72414 "main.bcf" "main.bbl" "main" 1762840680.23856 0
-  "main.bcf" 1762840679 108156 073664220466f8cbf81515a099e57095 "pdflatex"
+["biber main"] 1763269773.86684 "main.bcf" "main.bbl" "main" 1763270658.67526 0
+  "main.bcf" 1763270658 108017 18c376ae5bf9686da7beffdb7bca4202 "pdflatex"
   "references/chapter-1.bib" 1761462150 1783 6be9f18fbf05c41e172e3e236e8536f7 ""
   "references/chapter-2.bib" 1761462150 248 af9e829b796efe469a2b1b80c469900a ""
-  "references/datareport.bib" 1762232647 15534 dfca3c28e6f01298afab8c1c4379b2ec ""
+  "references/datareport.bib" 1763269761 17815 3f3ee799ed2c2a840b53fecc198e6c48 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1762840677.75672 "c:/WorkSpace/master/ATTT/NT2102/doc/proposal/main.tex" "main.pdf" "main" 1762840680.23952 0
+["pdflatex"] 1763270656.10244 "c:/WorkSpace/master/ATTT/NT2102/doc/proposal/main.tex" "main.pdf" "main" 1763270658.67679 0
   "C:/Users/DELL/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1761963579 89969 e95579120a3aa0ebc21d2737ca2ba701 ""
   "C:/Users/DELL/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1761542774 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/DELL/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1761489397 24224616 db29b51e2cd65555e44ed34a35c44762 ""
@@ -262,17 +262,17 @@
   "imgs/UIT-logo.png" 1761462152 27557 635e4121fcd66543d39e8ac06aa22b2b ""
   "imgs/ser_model.png" 1762183926 284205 c32fbbf99cc959b20932d4d0c9b462b8 ""
   "imgs/vnu_logo.png" 1761462152 11112 da3dfd2e9f371a742cbfe590bfadbf69 ""
-  "main.aux" 1762840679 6679 3f9e421330c56f86855ecad394a22c17 "pdflatex"
-  "main.bbl" 1762840606 20596 257d3e8e617ebd1456a593aaeed3d1e4 "biber main"
-  "main.out" 1762840679 883 af6e6168cb4225180c5f2911f31111c5 "pdflatex"
-  "main.run.xml" 1762840679 2404 09751962789dc3f1fabc1e371b64506b "pdflatex"
+  "main.aux" 1763270658 6362 dfab26e423ac74f274168f62a59fed07 "pdflatex"
+  "main.bbl" 1763269776 18337 29af7d2a8ab3e495c9c4a687610be66e "biber main"
+  "main.out" 1763270658 883 af6e6168cb4225180c5f2911f31111c5 "pdflatex"
+  "main.run.xml" 1763270658 2404 09751962789dc3f1fabc1e371b64506b "pdflatex"
   "main.tex" 1762840677 1839 d472bd7b87c5a1dc775dea2e0ec04076 ""
-  "proposal/vn/section1.tex" 1762233198 5069 f31978a5936d4be0867ad12f5327ac26 ""
+  "proposal/vn/section1.tex" 1763270655 6114 f8dfa6842857f77ba2cd4c6e6a5754d1 ""
   "proposal/vn/section2.tex" 1762095168 584 008e26047e3c033d1ca587b422fd7f6b ""
   "proposal/vn/section3.tex" 1762262274 7714 571c822709677e20a0eda893db530d66 ""
   "proposal/vn/section4.tex" 1762261236 1943 11e60be70fbd6f51710a787d9517fd64 ""
   "proposal/vn/section5.tex" 1762262274 938 7803db59969b3a87f331cdc856f0f8fa ""
-  "uitproposal.cls" 1761462150 3970 04405501221a4c83bbc9dc17968347ff ""
+  "uitproposal.cls" 1762863807 3963 740b9e643eb96f7de43623d0404d52eb ""
   (generated)
   "main.aux"
   "main.bcf"
